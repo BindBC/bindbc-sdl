@@ -483,6 +483,11 @@ struct SDL_PenProximityEvent{
 		
 		alias pen_state = penState;
 	}
+	static if(sdlVersion >= Version(3,4,18)){
+		SDL_PenDeviceType deviceType;
+		
+		alias device_type = deviceType;
+	}
 }
 
 struct SDL_PenMotionEvent{
@@ -495,6 +500,11 @@ struct SDL_PenMotionEvent{
 	float x, y;
 	
 	alias pen_state = penState;
+	static if(sdlVersion >= Version(3,4,18)){
+		SDL_PenDeviceType deviceType;
+		
+		alias device_type = deviceType;
+	}
 }
 
 struct SDL_PenTouchEvent{
@@ -508,6 +518,11 @@ struct SDL_PenTouchEvent{
 	bool eraser, down;
 	
 	alias pen_state = penState;
+	static if(sdlVersion >= Version(3,4,18)){
+		SDL_PenDeviceType deviceType;
+		
+		alias device_type = deviceType;
+	}
 }
 
 struct SDL_PenButtonEvent{
@@ -522,6 +537,11 @@ struct SDL_PenButtonEvent{
 	bool down;
 	
 	alias pen_state = penState;
+	static if(sdlVersion >= Version(3,4,18)){
+		SDL_PenDeviceType deviceType;
+		
+		alias device_type = deviceType;
+	}
 }
 
 struct SDL_PenAxisEvent{
@@ -536,6 +556,11 @@ struct SDL_PenAxisEvent{
 	float value;
 	
 	alias pen_state = penState;
+	static if(sdlVersion >= Version(3,4,18)){
+		SDL_PenDeviceType deviceType;
+		
+		alias device_type = deviceType;
+	}
 }
 
 struct SDL_DropEvent{

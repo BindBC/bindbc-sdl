@@ -278,6 +278,11 @@ mixin(makeEnumBind(q{SDL_KeyCode}, q{SDL_KeyCode_}, aliases: [q{SDLK}, q{SDL_Key
 		{{q{lHyper},                q{SDLK_LHYPER}},                q{0x2000_0006U}},
 		{{q{rHyper},                q{SDLK_RHYPER}},                q{0x2000_0007U}},
 	];
+	if(sdlVersion >= Version(3,4,18)){
+		EnumMember add =
+			{{q{front},             q{SDLK_FRONT}},                 q{0x4000_00A5U}};
+		ret ~= add;
+	}
 	return ret;
 }()));
 alias SDL_Keycode_ = SDL_KeyCode_;

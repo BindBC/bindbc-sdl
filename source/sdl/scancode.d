@@ -260,6 +260,11 @@ mixin(makeEnumBind(q{SDL_Scancode}, members: (){
 		{{q{reserved},              q{SDL_SCANCODE_RESERVED}},                q{400}},
 		{{q{count},                 q{SDL_SCANCODE_COUNT}},                   q{512}},
 	];
+	if(sdlVersion >= Version(3,4,18)){
+		EnumMember add =
+			{{q{front},             q{SDL_SCANCODE_FRONT}},                   q{165}};
+		ret ~= add;
+	}
 	return ret;
 }()));
 

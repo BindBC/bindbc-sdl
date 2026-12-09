@@ -85,8 +85,8 @@ struct SDL_AudioSpec{
 }
 
 pragma(inline,true)
-int SDL_AUDIO_FRAMESIZE(SDL_AudioSpec x) nothrow @nogc pure @safe =>
-	SDL_AUDIO_BYTESIZE(x.format) * x.channels;
+uint SDL_AUDIO_FRAMESIZE(SDL_AudioSpec x) nothrow @nogc pure @safe =>
+	SDL_AUDIO_BYTESIZE(x.format) * cast(uint)x.channels;
 
 struct SDL_AudioStream;
 

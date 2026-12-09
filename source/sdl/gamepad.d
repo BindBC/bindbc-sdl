@@ -36,6 +36,11 @@ mixin(makeEnumBind(q{SDL_GamepadType}, members: (){
 			{{q{gamecube},                 q{SDL_GAMEPAD_TYPE_GAMECUBE}}};
 		ret ~= add;
 	}
+	if(sdlVersion >= Version(3,4,18)){
+		EnumMember add =
+			{{q{steam},                    q{SDL_GAMEPAD_TYPE_STEAM}}};
+		ret ~= add;
+	}
 	{
 		EnumMember add =
 			{{q{count},                    q{SDL_GAMEPAD_TYPE_COUNT}}};

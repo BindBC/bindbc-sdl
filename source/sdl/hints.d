@@ -311,6 +311,11 @@ mixin(makeEnumBind(q{SDL_Hint}, untyped: true, members: (){
 			{{q{androidAAudioInputPreset},          q{SDL_HINT_ANDROID_AAUDIO_INPUT_PRESET}},                q{"SDL_ANDROID_AAUDIO_INPUT_PRESET"}};
 		ret ~= add;
 	}
+	if(sdlVersion >= Version(3,4,20)){
+		EnumMember add =
+			{{q{ps2GSColourDepth},                  q{SDL_HINT_PS2_GS_COLOUR_DEPTH}},                        q{"SDL_PS2_GS_COLOR_DEPTH"}, aliases: [{q{ps2GSColorDepth}, q{SDL_HINT_PS2_GS_COLOR_DEPTH}}]};
+		ret ~= add;
+	}
 	return ret;
 }()));
 

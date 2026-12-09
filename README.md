@@ -264,6 +264,8 @@ It is necessary to specify only a single version identifier per library. For exa
 | 3.4.10      | `SDL_3_4_10`     |
 | 3.4.12      | `SDL_3_4_12`     |
 | 3.4.16      | `SDL_3_4_16`     |
+| 3.4.18      | `SDL_3_4_18`     |
+| 3.4.20      | `SDL_3_4_20`     |
 
 </details>
 

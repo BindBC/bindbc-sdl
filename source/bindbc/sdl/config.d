@@ -31,7 +31,9 @@ enum dStyleEnums = (){
 }();
 
 enum sdlVersion = (){
-	version(SDL_3_4_16)       return Version(3,4,16);
+	version(SDL_3_4_20)       return Version(3,4,20);
+	else version(SDL_3_4_18)  return Version(3,4,18);
+	else version(SDL_3_4_16)  return Version(3,4,16);
 	else version(SDL_3_4_12)  return Version(3,4,12);
 	else version(SDL_3_4_10)  return Version(3,4,10);
 	else version(SDL_3_4_4)   return Version(3,4,4);

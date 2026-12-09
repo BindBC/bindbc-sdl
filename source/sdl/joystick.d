@@ -129,7 +129,7 @@ static assert(
 	((void*).sizeof == 8 && SDL_VirtualJoystickDesc.sizeof == 136)
 );
 
-mixin(makeEnumBind(q{SDLProp_JoystickCap}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_JoystickCap}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{monoLEDBoolean},          q{SDL_PROP_JOYSTICK_CAP_MONO_LED_BOOLEAN}},          q{"SDL.joystick.cap.mono_led"}},
 		{{q{rgbLEDBoolean},           q{SDL_PROP_JOYSTICK_CAP_RGB_LED_BOOLEAN}},           q{"SDL.joystick.cap.rgb_led"}},

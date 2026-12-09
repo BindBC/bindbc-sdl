@@ -41,7 +41,7 @@ mixin(makeEnumBind(q{SDL_Capitalisation}, aliases: [q{SDL_Capitalise}, q{SDL_Cap
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_TextInput}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_TextInput}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{typeNumber},                q{SDL_PROP_TEXTINPUT_TYPE_NUMBER}},                 q{"SDL.textinput.type"}},
 		{{q{capitalisationNumber},      q{SDL_PROP_TEXTINPUT_CAPITALISATION_NUMBER}},       q{"SDL.textinput.capitalization"}, aliases: [{q{capitalizationNumber}, q{SDL_PROP_TEXTINPUT_CAPITALIZATION_NUMBER}}]},

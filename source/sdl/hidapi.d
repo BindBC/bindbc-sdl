@@ -57,7 +57,7 @@ struct SDL_HIDDeviceInfo{
 alias SDL_hid_device_info = SDL_HIDDeviceInfo;
 
 static if(sdlVersion >= Version(3,4,0))
-mixin(makeEnumBind(q{SDLProp_HIDAPI}, aliases: [q{SDLProp_hidapi}], members: (){
+mixin(makeEnumBind(q{SDLProp_HIDAPI}, aliases: [q{SDLProp_hidapi}], untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{libusbDeviceHandlePointer},    q{SDL_PROP_HIDAPI_LIBUSB_DEVICE_HANDLE_POINTER}},    q{"SDL.hidapi.libusb.device.handle"}},
 	];

@@ -76,7 +76,7 @@ struct SDL_Surface{
 	alias refcount = refCount;
 }
 
-mixin(makeEnumBind(q{SDLProp_Surface}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_Surface}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{sdrWhitePointFloat},       q{SDL_PROP_SURFACE_SDR_WHITE_POINT_FLOAT}},      q{"SDL.surface.SDR_white_point"}},
 		{{q{hdrHeadroomFloat},         q{SDL_PROP_SURFACE_HDR_HEADROOM_FLOAT}},         q{"SDL.surface.HDR_headroom"}},

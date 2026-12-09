@@ -91,7 +91,7 @@ int SDL_AUDIO_FRAMESIZE(SDL_AudioSpec x) nothrow @nogc pure @safe =>
 struct SDL_AudioStream;
 
 static if(sdlVersion >= Version(3,4,0))
-mixin(makeEnumBind(q{SDLProp_AudioStream}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_AudioStream}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{autoCleanupBoolean}, q{SDL_PROP_AUDIOSTREAM_AUTO_CLEANUP_BOOLEAN}}, q{"SDL.audiostream.auto_cleanup"}},
 	];

@@ -18,7 +18,7 @@ alias SDL_DisplayID = uint;
 
 alias SDL_WindowID = uint;
 
-mixin(makeEnumBind(q{SDLProp_GlobalVideo}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GlobalVideo}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{waylandWlDisplayPointer},    q{SDL_PROP_GLOBAL_VIDEO_WAYLAND_WL_DISPLAY_POINTER}},    q{"SDL.video.wayland.wl_display"}},
 	];
@@ -246,7 +246,7 @@ mixin(makeEnumBind(q{SDL_GLContextResetNotification}, q{SDL_GLContextResetNotifi
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_Display}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_Display}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{hdrEnabledBoolean},               q{SDL_PROP_DISPLAY_HDR_ENABLED_BOOLEAN}},                q{"SDL.display.HDR_enabled"}},
 		{{q{kmsDRMPanelOrientationNumber},    q{SDL_PROP_DISPLAY_KMSDRM_PANEL_ORIENTATION_NUMBER}},    q{"SDL.display.KMSDRM.panel_orientation"}},
@@ -260,7 +260,7 @@ mixin(makeEnumBind(q{SDLProp_Display}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_WindowCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_WindowCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{alwaysOnTopBoolean},                 q{SDL_PROP_WINDOW_CREATE_ALWAYS_ON_TOP_BOOLEAN}},                  q{"SDL.window.create.always_on_top"}},
 		{{q{borderlessBoolean},                  q{SDL_PROP_WINDOW_CREATE_BORDERLESS_BOOLEAN}},                     q{"SDL.window.create.borderless"}},
@@ -313,7 +313,7 @@ mixin(makeEnumBind(q{SDLProp_WindowCreate}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_Window}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_Window}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{shapePointer},                            q{SDL_PROP_WINDOW_SHAPE_POINTER}},                                q{"SDL.window.shape"}},
 		{{q{hdrEnabledBoolean},                       q{SDL_PROP_WINDOW_HDR_ENABLED_BOOLEAN}},                          q{"SDL.window.HDR_enabled"}},

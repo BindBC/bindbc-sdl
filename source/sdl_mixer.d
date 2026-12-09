@@ -42,14 +42,14 @@ bool versionAtLeast(uint x, uint y, uint z) nothrow @nogc pure @safe =>
 	(majorVersion >  x || minorVersion >  y || microVersion >= z);
 alias SDL_MIXER_VERSION_ATLEAST = versionAtLeast;
 
-mixin(makeEnumBind(q{MIXProp_Mixer}, members: (){
+mixin(makeEnumBind(q{MIXProp_Mixer}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{deviceNumber},    q{MIX_PROP_MIXER_DEVICE_NUMBER}},    q{"SDL_mixer.mixer.device"}},
 	];
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{MIXProp_Audio}, members: (){
+mixin(makeEnumBind(q{MIXProp_Audio}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{loadIOStreamPointer},            q{MIX_PROP_AUDIO_LOAD_IOSTREAM_POINTER}},              q{"SDL_mixer.audio.load.iostream"}},
 		{{q{loadCloseIOBoolean},             q{MIX_PROP_AUDIO_LOAD_CLOSEIO_BOOLEAN}},               q{"SDL_mixer.audio.load.closeIO"}},
@@ -61,7 +61,7 @@ mixin(makeEnumBind(q{MIXProp_Audio}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{MIXProp_Metadata}, members: (){
+mixin(makeEnumBind(q{MIXProp_Metadata}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{titleString},                q{MIX_PROP_METADATA_TITLE_STRING}},                 q{"SDL_mixer.metadata.title"}},
 		{{q{artistString},               q{MIX_PROP_METADATA_ARTIST_STRING}},                q{"SDL_mixer.metadata.artist"}},
@@ -84,7 +84,7 @@ enum: long{
 	MIX_DURATION_INFINITE = MIX_Duration_Infinite,
 }
 
-mixin(makeEnumBind(q{MIXProp_Play}, members: (){
+mixin(makeEnumBind(q{MIXProp_Play}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{loopsNumber},                        q{MIX_PROP_PLAY_LOOPS_NUMBER}},                          q{"SDL_mixer.play.loops"}},
 		{{q{maxFrameNumber},                     q{MIX_PROP_PLAY_MAX_FRAME_NUMBER}},                      q{"SDL_mixer.play.max_frame"}},

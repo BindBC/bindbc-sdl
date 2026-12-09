@@ -29,7 +29,7 @@ mixin(makeEnumBind(q{SDL_FileDialogueType}, aliases: [q{SDL_FileDialogue}, q{SDL
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_FileDialogue}, q{const(char)*}, aliases: [q{SDLProp_FileDialog}], members: (){
+mixin(makeEnumBind(q{SDLProp_FileDialogue}, untyped: true, aliases: [q{SDLProp_FileDialog}], members: (){
 	EnumMember[] ret = [
 		{{q{filtersPointer},    q{SDL_PROP_FILE_DIALOG_FILTERS_POINTER}},    q{"SDL.filedialog.filters"}},
 		{{q{nFiltersNumber},    q{SDL_PROP_FILE_DIALOG_NFILTERS_NUMBER}},    q{"SDL.filedialog.nfilters"}},

@@ -73,7 +73,7 @@ struct SDL_Texture{
 	alias refcount = refCount;
 }
 
-mixin(makeEnumBind(q{SDLProp_RendererCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_RendererCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},                              q{SDL_PROP_RENDERER_CREATE_NAME_STRING}},                                  q{"SDL.renderer.create.name"}},
 		{{q{windowPointer},                           q{SDL_PROP_RENDERER_CREATE_WINDOW_POINTER}},                               q{"SDL.renderer.create.window"}},
@@ -99,7 +99,7 @@ mixin(makeEnumBind(q{SDLProp_RendererCreate}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_Renderer}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_Renderer}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},                              q{SDL_PROP_RENDERER_NAME_STRING}},                                  q{"SDL.renderer.name"}},
 		{{q{windowPointer},                           q{SDL_PROP_RENDERER_WINDOW_POINTER}},                               q{"SDL.renderer.window"}},
@@ -134,7 +134,7 @@ mixin(makeEnumBind(q{SDLProp_Renderer}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_TextureCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_TextureCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{colourspaceNumber},           q{SDL_PROP_TEXTURE_CREATE_COLOURSPACE_NUMBER}},             q{"SDL.texture.create.colorspace"}, aliases: [{q{colorspaceNumber}, q{SDL_PROP_TEXTURE_CREATE_COLORSPACE_NUMBER}}]},
 		{{q{formatNumber},                q{SDL_PROP_TEXTURE_CREATE_FORMAT_NUMBER}},                  q{"SDL.texture.create.format"}},
@@ -173,7 +173,7 @@ mixin(makeEnumBind(q{SDLProp_TextureCreate}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_Texture}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_Texture}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{colourspaceNumber},               q{SDL_PROP_TEXTURE_COLOURSPACE_NUMBER}},                 q{"SDL.texture.colorspace"}, aliases: [{q{colorspaceNumber}, q{SDL_PROP_TEXTURE_COLORSPACE_NUMBER}}]},
 		{{q{formatNumber},                    q{SDL_PROP_TEXTURE_FORMAT_NUMBER}},                      q{"SDL.texture.format"}},

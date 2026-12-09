@@ -982,7 +982,7 @@ struct SDL_GPUStorageTextureReadWriteBinding{
 	alias mip_level = mipLevel;
 }
 
-mixin(makeEnumBind(q{SDLProp_GPUDeviceCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUDeviceCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{debugModeBoolean},                                q{SDL_PROP_GPU_DEVICE_CREATE_DEBUGMODE_BOOLEAN}},                               q{"SDL.gpu.device.create.debugmode"}},
 		{{q{preferLowPowerBoolean},                           q{SDL_PROP_GPU_DEVICE_CREATE_PREFERLOWPOWER_BOOLEAN}},                          q{"SDL.gpu.device.create.preferlowpower"}},
@@ -1037,7 +1037,7 @@ struct SDL_GPUVulkanOptions{
 	alias instance_extension_names = instanceExtensionNames;
 }
 
-mixin(makeEnumBind(q{SDLProp_GPUDevice}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUDevice}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},             q{SDL_PROP_GPU_DEVICE_NAME_STRING}},              q{"SDL.gpu.device.name"}},
 		{{q{driverNameString},       q{SDL_PROP_GPU_DEVICE_DRIVER_NAME_STRING}},       q{"SDL.gpu.device.driver_name"}},
@@ -1047,35 +1047,35 @@ mixin(makeEnumBind(q{SDLProp_GPUDevice}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_GPUComputePipelineCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUComputePipelineCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},    q{SDL_PROP_GPU_COMPUTEPIPELINE_CREATE_NAME_STRING}},    q{"SDL.gpu.computepipeline.create.name"}},
 	];
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_GPUGraphicsPipelineCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUGraphicsPipelineCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},    q{SDL_PROP_GPU_GRAPHICSPIPELINE_CREATE_NAME_STRING}},    q{"SDL.gpu.graphicspipeline.create.name"}},
 	];
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_GPUSamplerCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUSamplerCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},    q{SDL_PROP_GPU_SAMPLER_CREATE_NAME_STRING}},    q{"SDL.gpu.sampler.create.name"}},
 	];
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_GPUShaderCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUShaderCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},    q{SDL_PROP_GPU_SHADER_CREATE_NAME_STRING}},    q{"SDL.gpu.shader.create.name"}},
 	];
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_GPUTextureCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUTextureCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{d3d12ClearRFloat},          q{SDL_PROP_GPU_TEXTURE_CREATE_D3D12_CLEAR_R_FLOAT}},          q{"SDL.gpu.createtexture.d3d12.clear.r"}},
 		{{q{d3d12ClearGFloat},          q{SDL_PROP_GPU_TEXTURE_CREATE_D3D12_CLEAR_G_FLOAT}},          q{"SDL.gpu.createtexture.d3d12.clear.g"}},
@@ -1088,14 +1088,14 @@ mixin(makeEnumBind(q{SDLProp_GPUTextureCreate}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_GPUBufferCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUBufferCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},    q{SDL_PROP_GPU_BUFFER_CREATE_NAME_STRING}},    q{"SDL.gpu.buffer.create.name"}},
 	];
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_GPUTransferBufferCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_GPUTransferBufferCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},    q{SDL_PROP_GPU_TRANSFERBUFFER_CREATE_NAME_STRING}},    q{"SDL.gpu.transferbuffer.create.name"}},
 	];

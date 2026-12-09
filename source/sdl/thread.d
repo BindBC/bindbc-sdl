@@ -66,7 +66,7 @@ pragma(inline,true) nothrow @nogc{
 		SDL_CreateThreadWithPropertiesRuntime(props, cast(SDL_FunctionPointer)SDL_BeginThreadFunction, cast(SDL_FunctionPointer)SDL_EndThreadFunction);
 }
 
-mixin(makeEnumBind(q{SDLProp_ThreadCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_ThreadCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{entryFunctionPointer},    q{SDL_PROP_THREAD_CREATE_ENTRY_FUNCTION_POINTER}},    q{"SDL.thread.create.entry_function"}},
 		{{q{nameString},              q{SDL_PROP_THREAD_CREATE_NAME_STRING}},               q{"SDL.thread.create.name"}},

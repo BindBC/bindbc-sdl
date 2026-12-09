@@ -150,7 +150,7 @@ struct SDL_GamepadBinding{
 	alias output_type = outputType;
 }
 
-mixin(makeEnumBind(q{SDLProp_GamepadCap}, q{SDLProp_JoystickCap}, members: (){
+mixin(makeEnumBind(q{SDLProp_GamepadCap}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{monoLEDBoolean},          q{SDL_PROP_GAMEPAD_CAP_MONO_LED_BOOLEAN}},          q{SDLProp_JoystickCap.monoLEDBoolean}},
 		{{q{rgbLEDBoolean},           q{SDL_PROP_GAMEPAD_CAP_RGB_LED_BOOLEAN}},           q{SDLProp_JoystickCap.rgbLEDBoolean}},

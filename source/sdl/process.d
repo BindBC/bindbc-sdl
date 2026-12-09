@@ -23,7 +23,7 @@ mixin(makeEnumBind(q{SDL_ProcessIO}, aliases: [q{SDL_ProcessStdIO}], members: ()
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_ProcessCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_ProcessCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{argsPointer},                   q{SDL_PROP_PROCESS_CREATE_ARGS_POINTER}},                q{"SDL.process.create.args"}},
 		{{q{environmentPointer},            q{SDL_PROP_PROCESS_CREATE_ENVIRONMENT_POINTER}},         q{"SDL.process.create.environment"}},
@@ -46,7 +46,7 @@ mixin(makeEnumBind(q{SDLProp_ProcessCreate}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_Process}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_Process}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{pidNumber},            q{SDL_PROP_PROCESS_PID_NUMBER}},            q{"SDL.process.pid"}},
 		{{q{stdInPointer},         q{SDL_PROP_PROCESS_STDIN_POINTER}},         q{"SDL.process.stdin"}},

@@ -47,7 +47,7 @@ struct NET_StreamSocket;
 
 struct NET_Server;
 
-mixin(makeEnumBind(q{NETProp_Server}, members: (){
+mixin(makeEnumBind(q{NETProp_Server}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{reuseAddrBoolean},    q{NET_PROP_SERVER_REUSEADDR_BOOLEAN}},    q{"NET.server.reuseaddr"}},
 	];
@@ -63,7 +63,7 @@ struct NET_Datagram{
 	int bufLen;
 }
 
-mixin(makeEnumBind(q{NETProp_DatagramSocket}, members: (){
+mixin(makeEnumBind(q{NETProp_DatagramSocket}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{reuseAddrBoolean},         q{NET_PROP_DATAGRAM_SOCKET_REUSEADDR_BOOLEAN}},          q{"NET.datagram_socket.reuseaddr"}},
 		{{q{allowBroadcastBoolean},    q{NET_PROP_DATAGRAM_SOCKET_ALLOW_BROADCAST_BOOLEAN}},    q{"NET.datagram_socket.allow_broadcast"}},

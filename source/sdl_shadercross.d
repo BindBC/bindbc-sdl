@@ -114,7 +114,7 @@ struct SDL_ShaderCross_SPIRV_Info{
 	alias shader_stage = shaderStage;
 }
 
-mixin(makeEnumBind(q{SDL_ShaderCrossProp_Shader}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDL_ShaderCrossProp_Shader}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{debugEnableBoolean},           q{SDL_SHADERCROSS_PROP_SHADER_DEBUG_ENABLE_BOOLEAN}},            q{"SDL_shadercross.spirv.debug.enable"}},
 		{{q{debugNameString},              q{SDL_SHADERCROSS_PROP_SHADER_DEBUG_NAME_STRING}},               q{"SDL_shadercross.spirv.debug.name"}},
@@ -123,7 +123,7 @@ mixin(makeEnumBind(q{SDL_ShaderCrossProp_Shader}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDL_ShaderCrossProp_SPIRV}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDL_ShaderCrossProp_SPIRV}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{psslCompatibilityBoolean},    q{SDL_SHADERCROSS_PROP_SPIRV_PSSL_COMPATIBILITY_BOOLEAN}},    q{"SDL_shadercross.spirv.pssl.compatibility"}},
 		{{q{mslVersionString},            q{SDL_SHADERCROSS_PROP_SPIRV_MSL_VERSION_STRING}},            q{"SDL_shadercross.spirv.msl.version"}},

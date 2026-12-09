@@ -42,7 +42,7 @@ extern(C) nothrow{
 }
 
 alias SDLProp_AppMetadata_ = const(char)*;
-mixin(makeEnumBind(q{SDLProp_AppMetadata}, q{SDLProp_AppMetadata_}, members: (){
+mixin(makeEnumBind(q{SDLProp_AppMetadata}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{nameString},          q{SDL_PROP_APP_METADATA_NAME_STRING}},          q{"SDL.app.metadata.name"}},
 		{{q{versionString},       q{SDL_PROP_APP_METADATA_VERSION_STRING}},       q{"SDL.app.metadata.version"}},

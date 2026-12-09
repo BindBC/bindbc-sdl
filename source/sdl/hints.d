@@ -9,7 +9,7 @@ module sdl.hints;
 import bindbc.sdl.config, bindbc.sdl.codegen;
 
 alias SDL_Hint_ = const(char)*;
-mixin(makeEnumBind(q{SDL_Hint}, q{SDL_Hint_}, members: (){
+mixin(makeEnumBind(q{SDL_Hint}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{allowAltTabWhileGrabbed},               q{SDL_HINT_ALLOW_ALT_TAB_WHILE_GRABBED}},                q{"SDL_ALLOW_ALT_TAB_WHILE_GRABBED"}},
 		{{q{androidAllowRecreateActivity},          q{SDL_HINT_ANDROID_ALLOW_RECREATE_ACTIVITY}},            q{"SDL_ANDROID_ALLOW_RECREATE_ACTIVITY"}},

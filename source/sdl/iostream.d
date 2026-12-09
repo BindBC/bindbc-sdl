@@ -56,7 +56,7 @@ static assert(
 
 struct SDL_IOStream;
 
-mixin(makeEnumBind(q{SDLProp_IOStream}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_IOStream}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{windowsHandlePointer},    q{SDL_PROP_IOSTREAM_WINDOWS_HANDLE_POINTER}},    q{"SDL.iostream.windows.handle"}},
 		{{q{stdIOFilePointer},        q{SDL_PROP_IOSTREAM_STDIO_FILE_POINTER}},        q{"SDL.iostream.stdio.file"}},
@@ -66,7 +66,7 @@ mixin(makeEnumBind(q{SDLProp_IOStream}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_IOStreamMemory}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_IOStreamMemory}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{pointer},                q{SDL_PROP_IOSTREAM_MEMORY_POINTER}},              q{"SDL.iostream.memory.base"}},
 		{{q{sizeNumber},             q{SDL_PROP_IOSTREAM_MEMORY_SIZE_NUMBER}},          q{"SDL.iostream.memory.size"}},
@@ -80,7 +80,7 @@ mixin(makeEnumBind(q{SDLProp_IOStreamMemory}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{SDLProp_IOStreamDynamic}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{SDLProp_IOStreamDynamic}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{memoryPointer},      q{SDL_PROP_IOSTREAM_DYNAMIC_MEMORY_POINTER}},      q{"SDL.iostream.dynamic.memory"}},
 		{{q{chunkSizeNumber},    q{SDL_PROP_IOSTREAM_DYNAMIC_CHUNKSIZE_NUMBER}},    q{"SDL.iostream.dynamic.chunksize"}},

@@ -45,7 +45,7 @@ alias SDL_TTF_VERSION_ATLEAST = versionAtLeast;
 
 struct TTF_Font;
 
-mixin(makeEnumBind(q{TTFProp_FontCreate}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{TTFProp_FontCreate}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{filenameString},              q{TTF_PROP_FONT_CREATE_FILENAME_STRING}},               q{"SDL_ttf.font.create.filename"}},
 		{{q{ioStreamPointer},             q{TTF_PROP_FONT_CREATE_IOSTREAM_POINTER}},              q{"SDL_ttf.font.create.iostream"}},
@@ -60,7 +60,7 @@ mixin(makeEnumBind(q{TTFProp_FontCreate}, q{const(char)*}, members: (){
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{TTFProp_FontOutline}, q{const(char)*}, members: (){
+mixin(makeEnumBind(q{TTFProp_FontOutline}, untyped: true, members: (){
 	EnumMember[] ret = [
 		{{q{lineCapNumber},       q{TTF_PROP_FONT_OUTLINE_LINE_CAP_NUMBER}},       q{"SDL_ttf.font.outline.line_cap"}},
 		{{q{lineJoinNumber},      q{TTF_PROP_FONT_OUTLINE_LINE_JOIN_NUMBER}},      q{"SDL_ttf.font.outline.line_join"}},
@@ -161,7 +161,7 @@ struct TTF_Text{
 	alias refcount = refCount;
 }
 
-mixin(makeEnumBind(q{TTFProp_RendererTextEngineCreate}, q{const(char)*}, aliases: [q{TTFProp_RendererTextEngine}], members: (){
+mixin(makeEnumBind(q{TTFProp_RendererTextEngineCreate}, untyped: true, aliases: [q{TTFProp_RendererTextEngine}], members: (){
 	EnumMember[] ret = [
 		{{q{renderer},            q{TTF_PROP_RENDERER_TEXT_ENGINE_RENDERER}},              q{"SDL_ttf.renderer_text_engine.create.renderer"}},
 		{{q{atlasTextureSize},    q{TTF_PROP_RENDERER_TEXT_ENGINE_ATLAS_TEXTURE_SIZE}},    q{"SDL_ttf.renderer_text_engine.create.atlas_texture_size"}},
@@ -169,7 +169,7 @@ mixin(makeEnumBind(q{TTFProp_RendererTextEngineCreate}, q{const(char)*}, aliases
 	return ret;
 }()));
 
-mixin(makeEnumBind(q{TTFProp_GPUTextEngineCreate}, q{const(char)*}, aliases: [q{TTFProp_GPUTextEngine}], members: (){
+mixin(makeEnumBind(q{TTFProp_GPUTextEngineCreate}, untyped: true, aliases: [q{TTFProp_GPUTextEngine}], members: (){
 	EnumMember[] ret = [
 		{{q{device},              q{TTF_PROP_GPU_TEXT_ENGINE_DEVICE}},                q{"SDL_ttf.gpu_text_engine.create.device"}},
 		{{q{atlasTextureSize},    q{TTF_PROP_GPU_TEXT_ENGINE_ATLAS_TEXTURE_SIZE}},    q{"SDL_ttf.gpu_text_engine.create.atlas_texture_size"}},
